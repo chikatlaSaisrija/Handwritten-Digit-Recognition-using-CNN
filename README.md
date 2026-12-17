@@ -99,6 +99,6 @@ Deploy as a web or mobile app for real-time equation recognition.
 
 ✨ Author
 
-Nelaturi Akhila
+chikatlasaisrija
 Integrated M.Tech (Software Engineering), VIT-AP University
-📧 Email: (akhilanelaturi2005@gmail.com)
+📧 Email: (chikatlsaisrija2004@gmail.com)
